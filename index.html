@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Vidraçaria Helena | Vidros em Campo Grande, MS</title>
+<meta name="description" content="Box de banheiro, janelas, portas, tampos e espelhos de vidro em Campo Grande. Peça seu orçamento no WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#0a1230;--blue:#1b3a9c;--yel:#f5c400;--paper:#eef1f6;--w:#fff;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Barlow,sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.dark{background:var(--ink);color:var(--w)}
+.blue{background:var(--blue);color:var(--w)}
+.tag{font:700 15px 'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px;color:var(--blue)}
+.dark .tag,.blue .tag{color:var(--yel)}
+h2{font-size:clamp(40px,9vw,76px);font-weight:800;margin-bottom:28px}
+.btn{display:inline-block;background:var(--yel);color:var(--ink);font:700 20px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.05em;padding:17px 28px;text-decoration:none;border:0;cursor:pointer}
+.btn.out{background:none;color:var(--w);border:2px solid var(--w)}
+.btn.dk{background:var(--ink);color:var(--yel)}
+/* topo */
+.top{padding:0;position:relative}
+.top .ph{aspect-ratio:4/3.4;overflow:hidden;background:#111}
+.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 52px}
+.nota{display:inline-flex;gap:10px;align-items:center;font:700 18px 'Barlow Condensed',sans-serif;letter-spacing:.06em;color:var(--yel);margin-bottom:16px;text-transform:uppercase}
+h1{font-size:clamp(54px,15vw,120px);font-weight:800;margin-bottom:18px}
+h1 span{color:var(--yel)}
+.top p.l{font-size:19px;max-width:520px;margin-bottom:26px;color:#d6dcf0}
+.top .bt{display:flex;flex-wrap:wrap;gap:12px}
+.bar{background:var(--yel);color:var(--ink);padding:0}
+.bar .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.bar div{padding:26px var(--m);border-bottom:2px solid var(--ink)}
+.bar div:nth-child(odd){border-right:2px solid var(--ink)}
+.bar b{display:block;font:800 52px/1 'Barlow Condensed',sans-serif}
+.bar span{font-weight:600;font-size:15px}
+/* serviços */
+.sv{display:grid;gap:56px}
+.s{display:grid;gap:20px;min-width:0}
+.s .pic{overflow:hidden;background:#cfd6e6;aspect-ratio:4/4.6}
+.s .pic img{width:100%;height:100%;object-fit:cover}
+.s .n{font:800 28px 'Barlow Condensed',sans-serif;color:var(--blue)}
+.s h3{font-size:50px;font-weight:800}
+.s p{max-width:46ch}
+.s .btn{justify-self:start;font-size:18px;padding:14px 22px}
+/* galeria */
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal figure{overflow:hidden;min-width:0;aspect-ratio:3/4;background:#222}
+.gal figure.w{grid-column:1/-1;aspect-ratio:16/10}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* passos */
+.ps{display:grid;gap:0}
+.ps div{border-top:2px solid var(--yel);padding:28px 0 36px}
+.ps b{font:800 88px/1 'Barlow Condensed',sans-serif;color:var(--yel)}
+.ps h3{font-size:38px;margin:6px 0 10px}
+.ps p{color:#dbe2f7;max-width:44ch}
+/* avaliações */
+.rv{display:grid;gap:18px}
+.rv blockquote{background:var(--w);padding:28px 24px;border-left:8px solid var(--blue)}
+.rv blockquote p{font-size:20px;line-height:1.5;margin-bottom:14px}
+.rv cite{font:700 17px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.08em;font-style:normal;color:var(--blue)}
+.rv .st{color:#a87f00;letter-spacing:3px;font-size:18px;margin-bottom:8px}
+/* pedido */
+form{background:var(--w);color:var(--ink);padding:30px 22px;max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+legend{font:800 34px 'Barlow Condensed',sans-serif;text-transform:uppercase;margin-bottom:10px}
+form label{display:block}
+fieldset label{padding:14px 16px;border:2px solid #c7cfe3;font-weight:600;cursor:pointer;display:flex;gap:12px;align-items:center}
+fieldset label:has(input[type=checkbox]:checked){background:var(--blue);color:var(--w);border-color:var(--blue)}
+label:has(:focus-visible){outline:3px solid var(--yel);outline-offset:2px}
+input[type=text]{width:100%;font:inherit;padding:14px;border:2px solid #c7cfe3;margin:8px 0 18px}
+[data-msg]{background:var(--paper);padding:14px;font-size:15px;margin-bottom:18px;border-left:6px solid var(--yel)}
+/* dúvidas */
+details{border-top:2px solid var(--ink);padding:22px 0}
+details:last-child{border-bottom:2px solid var(--ink)}
+summary{font:700 28px/1.1 'Barlow Condensed',sans-serif;text-transform:uppercase;cursor:pointer}
+details p{margin-top:12px;max-width:56ch}
+/* local */
+.loc{display:grid;gap:30px}
+.loc .pic img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hr{width:100%;border-collapse:collapse;margin:10px 0 20px}
+.hr td{padding:11px 0;border-bottom:1px solid #3a4676;font-size:18px}
+.hr td:last-child{text-align:right}
+footer{background:var(--ink);color:#aeb8dc;padding:30px var(--m) 110px;font-size:14px;border-top:1px solid #26305c}
+.fx{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fx.on{transform:none}
+.fx .btn{display:block;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+@media(min-width:820px){
+ .top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:760px}
+ .top .tx{order:1;align-self:center;padding:60px 56px}
+ .top .ph{order:2;aspect-ratio:auto;height:100%}
+ .bar .wrap{grid-template-columns:repeat(4,1fr)}.bar div{border-bottom:0;border-right:2px solid var(--ink)}
+ .sv{grid-template-columns:1fr 1fr;gap:64px 40px}
+ .gal{grid-template-columns:repeat(4,1fr)}.gal figure.w{grid-column:span 2;aspect-ratio:auto}
+ .ps{grid-template-columns:repeat(3,1fr);gap:36px}
+ .rv{grid-template-columns:1fr 1fr}
+ .loc{grid-template-columns:1fr 1fr;align-items:center}
+ .fx{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+
+<header class="top dark">
+ <div class="ph"><img data-abre="0" src="img/box-topo.jpg" alt="Box de vidro com perfil preto instalado em banheiro" width="1200" height="1000"></div>
+ <div class="tx">
+  <div class="nota" data-abre="0">★ 5,0 &nbsp;·&nbsp; 50 avaliações no Google</div>
+  <h1 data-abre="1">Vidraçaria Helena <span>Campo Grande, MS</span></h1>
+  <p class="l" data-abre="2">Box de banheiro, janelas, portas, tampos de mesa e espelhos de vidro, na Vila Nasser.</p>
+  <div class="bt" data-cta-topo data-abre="3">
+   <a class="btn" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
+   <a class="btn out" data-btn href="#servicos">Ver serviços</a>
+  </div>
+ </div>
+</header>
+
+<div class="bar"><div class="wrap">
+ <div><b>5,0</b><span>nota no Google</span></div>
+ <div><b>50</b><span>avaliações de clientes</span></div>
+ <div><b>4</b><span>tipos de serviço em vidro</span></div>
+ <div><b>Vila Nasser</b><span>Av. São Nicolau, 1003</span></div>
+</div></div>
+
+<section id="servicos"><div class="wrap">
+ <p class="tag">O que fazemos</p><h2>Vidro sob medida para a sua casa</h2>
+ <div class="sv">
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/box-full.jpg" alt="Box de banheiro em vidro com ferragem preta" loading="lazy" width="1200" height="1600"></div></div>
+   <p class="n">01</p><h3>Box de banheiro</h3><p>Box de vidro com perfil preto e porta de correr, instalado no seu banheiro.</p>
+   <a class="btn dk" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Quero%20um%20or%C3%A7amento%20de%20box%20de%20banheiro." target="_blank" rel="noopener">Orçar box</a></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/janela-j.jpg" alt="Janela de vidro de correr instalada" loading="lazy" width="1000" height="1000"></div></div>
+   <p class="n">02</p><h3>Janelas de vidro</h3><p>Janelas de vidro com ferragem preta. Cliente contratou 8 janelas e 3 portas e elogiou o resultado.</p>
+   <a class="btn dk" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Quero%20um%20or%C3%A7amento%20de%20janelas%20de%20vidro." target="_blank" rel="noopener">Orçar janelas</a></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/porta.jpg" alt="Porta de vidro com ferragem" loading="lazy" width="900" height="1000"></div></div>
+   <p class="n">03</p><h3>Portas de vidro</h3><p>Portas de vidro para a entrada, a varanda ou o quarto, instaladas com acabamento limpo.</p>
+   <a class="btn dk" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Quero%20um%20or%C3%A7amento%20de%20porta%20de%20vidro." target="_blank" rel="noopener">Orçar porta</a></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/mesa-tampo.jpg" alt="Mesa redonda com tampo de vidro" loading="lazy" width="1000" height="800"></div></div>
+   <p class="n">04</p><h3>Tampo de mesa</h3><p>Tampo de vidro temperado para mesa de jantar, feito na medida. Atendeu até cliente que encomendou do Rio de Janeiro.</p>
+   <a class="btn dk" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Quero%20um%20or%C3%A7amento%20de%20tampo%20de%20vidro." target="_blank" rel="noopener">Orçar tampo</a></article>
+  <article class="s"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/espelho.jpg" alt="Espelho lapidado em formato de diamante" loading="lazy" width="1000" height="800"></div></div>
+   <p class="n">05</p><h3>Espelhos</h3><p>Espelhos lapidados, inclusive em formatos diferentes como este de diamante.</p>
+   <a class="btn dk" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Quero%20um%20or%C3%A7amento%20de%20espelho." target="_blank" rel="noopener">Orçar espelho</a></article>
+ </div>
+</div></section>
+
+<section class="blue"><div class="wrap">
+ <p class="tag">Trabalhos feitos</p><h2>Vidro instalado, de verdade</h2>
+ <div class="gal">
+  <figure class="w"><img src="img/janela.jpg" alt="Janela e porta de vidro em obra" loading="lazy" width="1400" height="1050"></figure>
+  <figure><img src="img/box-porta.jpg" alt="Detalhe da porta do box" loading="lazy" width="1000" height="900"></figure>
+  <figure><img src="img/espelho-p.jpg" alt="Espelho lapidado" loading="lazy" width="800" height="800"></figure>
+  <figure><img src="img/mesa.jpg" alt="Mesa de jantar com tampo de vidro e quatro cadeiras" loading="lazy" width="1200" height="1600"></figure>
+  <figure><img src="img/box-topo.jpg" alt="Box de vidro e esquadria preta" loading="lazy" width="1200" height="1000"></figure>
+  <figure class="w"><img src="img/mesa-tampo.jpg" alt="Tampo de vidro redondo" loading="lazy" width="1000" height="800"></figure>
+ </div>
+</div></section>
+
+<section class="dark"><div class="wrap">
+ <p class="tag">Como funciona</p><h2>Do WhatsApp ao vidro instalado</h2>
+ <div class="ps">
+  <div><b>1</b><h3>Mande uma mensagem</h3><p>Chame no WhatsApp e conte o que precisa. Se tiver foto do local, ajuda.</p></div>
+  <div><b>2</b><h3>Receba o orçamento</h3><p>A equipe analisa o pedido e passa o orçamento pelo próprio WhatsApp.</p></div>
+  <div><b>3</b><h3>Serviço feito</h3><p>Combinado o orçamento, o vidro é feito e instalado.</p></div>
+ </div>
+ <p style="margin-top:36px"><a class="btn" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a></p>
+</div></section>
+
+<section><div class="wrap">
+ <p class="tag">Quem já contratou</p><h2>Quem deu 5 estrelas no Google</h2>
+ <div class="rv">
+  <blockquote><div class="st">★★★★★</div><p>Encomendei do RJ um tampo de vidro pq estava de mudança p Campo Grande e foram atenciosos e rápidos. Adorei !!!</p><cite>Graça G. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Excelente atendimento! Preço justo, o melhor orçamento e execução! Recomendo!!</p><cite>Rita C. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Fiz um tampo da minha mesa de jantar de vidro temperado ficou excelente o serviço. Ótimo atendimento, recomendo.</p><cite>Franklin C. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Serviço de excelência! Contratei instalação de 8 janelas e 3 portas. Ficou perfeito o serviço. Parabéns a equipe.</p><cite>Anderson A. · no Google</cite></blockquote>
+  <blockquote><div class="st">★★★★★</div><p>Super recomendo cumpriram todos os prazos, muito responsáveis, gostei muito.</p><cite>Mauro M. · no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="blue"><div class="wrap">
+ <p class="tag">Orçamento</p><h2>Monte o pedido de orçamento</h2>
+ <form data-pedido="5567996761156" data-oi="Oi, Vidraçaria Helena! Vim pelo site e quero orçamento de" data-verbo="pedir" data-vazio="vidro" data-fim="Pode me passar um orçamento?">
+  <fieldset><legend>O que você precisa?</legend>
+   <label><input type="checkbox" value="box de banheiro">Box de banheiro</label>
+   <label><input type="checkbox" value="janelas de vidro">Janelas de vidro</label>
+   <label><input type="checkbox" value="portas de vidro">Portas de vidro</label>
+   <label><input type="checkbox" value="tampo de mesa">Tampo de mesa</label>
+   <label><input type="checkbox" value="espelho">Espelho</label>
+  </fieldset>
+  <label for="det">Bairro e o que precisa</label>
+  <input id="det" type="text" maxlength="160" placeholder="Ex.: Vila Nasser, box de 1,20 m">
+  <p data-msg aria-live="polite">Oi, Vidraçaria Helena! Vim pelo site e quero orçamento de vidro. Pode me passar um orçamento?</p>
+  <a class="btn dk" data-btn data-envia href="https://wa.me/5567996761156" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section><div class="wrap">
+ <p class="tag">Dúvidas</p><h2>Perguntas comuns</h2>
+ <details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (67) 99676-1156. Conte o que precisa e, se puder, mande uma foto do local.</p></details>
+ <details><summary>Onde vocês atendem?</summary><p>A vidraçaria fica na Vila Nasser, em Campo Grande, MS. Para saber se atendem o seu bairro, pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário de atendimento?</summary><p>De segunda a sexta, das 7h às 11h e das 13h às 17h. Sábado e domingo fechado.</p></details>
+ <details><summary>Quanto custa?</summary><p>Depende da medida e do tipo de vidro. Pergunte no WhatsApp e receba o orçamento.</p></details>
+ <details><summary>Posso passar na loja?</summary><p>Pode. O endereço é Av. São Nicolau, 1003, Vila Nasser, Campo Grande, MS.</p></details>
+</div></section>
+
+<section class="dark"><div class="wrap loc">
+ <div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Vidraçaria Helena" loading="lazy" width="1400" height="630"></div></div>
+ <div>
+  <p class="tag">Onde estamos</p><h2>Vila Nasser, Campo Grande</h2>
+  <p>Av. São Nicolau, 1003 - Vila Nasser<br>Campo Grande - MS, 79116-270</p>
+  <table class="hr"><tr><td>Segunda a sexta</td><td>7h-11h · 13h-17h</td></tr><tr><td>Sábado e domingo</td><td>Fechado</td></tr></table>
+  <a class="btn" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+ </div>
+</div></section>
+<footer>Vidraçaria Helena · Av. São Nicolau, 1003, Vila Nasser, Campo Grande - MS · (67) 99676-1156</footer>
+<div class="fx" id="fx"><a class="btn" data-btn href="https://wa.me/5567996761156?text=Oi%2C%20Vidra%C3%A7aria%20Helena!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
